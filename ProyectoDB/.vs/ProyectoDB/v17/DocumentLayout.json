@@ -1,0 +1,119 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\OneDrive\\Desktop\\EXAMEN\\ProyectoDB\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{45D0C6ED-ECDD-4542-BAD1-33B080ABC595}|ProyectoDB.csproj|c:\\users\\user\\onedrive\\desktop\\examen\\proyectodb\\mdiprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{45D0C6ED-ECDD-4542-BAD1-33B080ABC595}|ProyectoDB.csproj|solutionrelative:mdiprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D0C6ED-ECDD-4542-BAD1-33B080ABC595}|ProyectoDB.csproj|C:\\Users\\User\\OneDrive\\Desktop\\EXAMEN\\ProyectoDB\\mdiprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D0C6ED-ECDD-4542-BAD1-33B080ABC595}|ProyectoDB.csproj|solutionrelative:mdiprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D0C6ED-ECDD-4542-BAD1-33B080ABC595}|ProyectoDB.csproj|C:\\Users\\User\\OneDrive\\Desktop\\EXAMEN\\ProyectoDB\\frmmantasistencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D0C6ED-ECDD-4542-BAD1-33B080ABC595}|ProyectoDB.csproj|solutionrelative:frmmantasistencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D0C6ED-ECDD-4542-BAD1-33B080ABC595}|ProyectoDB.csproj|C:\\Users\\User\\OneDrive\\Desktop\\EXAMEN\\ProyectoDB\\frmmantasistencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{45D0C6ED-ECDD-4542-BAD1-33B080ABC595}|ProyectoDB.csproj|solutionrelative:frmmantasistencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D0C6ED-ECDD-4542-BAD1-33B080ABC595}|ProyectoDB.csproj|C:\\Users\\User\\OneDrive\\Desktop\\EXAMEN\\ProyectoDB\\frmgridasistencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45D0C6ED-ECDD-4542-BAD1-33B080ABC595}|ProyectoDB.csproj|solutionrelative:frmgridasistencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45D0C6ED-ECDD-4542-BAD1-33B080ABC595}|ProyectoDB.csproj|C:\\Users\\User\\OneDrive\\Desktop\\EXAMEN\\ProyectoDB\\frmgridasistencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{45D0C6ED-ECDD-4542-BAD1-33B080ABC595}|ProyectoDB.csproj|solutionrelative:frmgridasistencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "mdiPrincipal.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\EXAMEN\\ProyectoDB\\mdiPrincipal.cs",
+              "RelativeDocumentMoniker": "mdiPrincipal.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\EXAMEN\\ProyectoDB\\mdiPrincipal.cs",
+              "RelativeToolTip": "mdiPrincipal.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAowCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T06:58:16.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "mdiPrincipal.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\EXAMEN\\ProyectoDB\\mdiPrincipal.cs",
+              "RelativeDocumentMoniker": "mdiPrincipal.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\EXAMEN\\ProyectoDB\\mdiPrincipal.cs [Dise\u00F1o]",
+              "RelativeToolTip": "mdiPrincipal.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T06:58:13.287Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmMantAsistencia.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\EXAMEN\\ProyectoDB\\frmMantAsistencia.cs",
+              "RelativeDocumentMoniker": "frmMantAsistencia.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\EXAMEN\\ProyectoDB\\frmMantAsistencia.cs",
+              "RelativeToolTip": "frmMantAsistencia.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAEYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T07:49:30.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmGridAsistencia.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\EXAMEN\\ProyectoDB\\frmGridAsistencia.cs",
+              "RelativeDocumentMoniker": "frmGridAsistencia.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\EXAMEN\\ProyectoDB\\frmGridAsistencia.cs",
+              "RelativeToolTip": "frmGridAsistencia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T14:37:21.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmMantAsistencia.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\EXAMEN\\ProyectoDB\\frmMantAsistencia.cs",
+              "RelativeDocumentMoniker": "frmMantAsistencia.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\EXAMEN\\ProyectoDB\\frmMantAsistencia.cs [Dise\u00F1o]",
+              "RelativeToolTip": "frmMantAsistencia.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T07:47:45.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmGridAsistencia.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\EXAMEN\\ProyectoDB\\frmGridAsistencia.cs",
+              "RelativeDocumentMoniker": "frmGridAsistencia.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\EXAMEN\\ProyectoDB\\frmGridAsistencia.cs [Dise\u00F1o]",
+              "RelativeToolTip": "frmGridAsistencia.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T07:33:37.448Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

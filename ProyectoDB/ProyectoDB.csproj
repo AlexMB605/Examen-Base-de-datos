@@ -1,0 +1,192 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{45D0C6ED-ECDD-4542-BAD1-33B080ABC595}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>ProyectoDB</RootNamespace>
+    <AssemblyName>ProyectoDB</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="frmGridAlumnos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmGridAlumnos.Designer.cs">
+      <DependentUpon>frmGridAlumnos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmGridAsistencia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmGridAsistencia.Designer.cs">
+      <DependentUpon>frmGridAsistencia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmGridMaterias.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmGridMaterias.Designer.cs">
+      <DependentUpon>frmGridMaterias.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmGridProfesores.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmGridProfesores.Designer.cs">
+      <DependentUpon>frmGridProfesores.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmMantAlumnos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMantAlumnos.Designer.cs">
+      <DependentUpon>frmMantAlumnos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmMantAsistencia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMantAsistencia.Designer.cs">
+      <DependentUpon>frmMantAsistencia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmMantMaterias.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMantMaterias.Designer.cs">
+      <DependentUpon>frmMantMaterias.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmMantProfesores.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMantProfesores.Designer.cs">
+      <DependentUpon>frmMantProfesores.cs</DependentUpon>
+    </Compile>
+    <Compile Include="mdiPrincipal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="mdiPrincipal.Designer.cs">
+      <DependentUpon>mdiPrincipal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="frmGridAlumnos.resx">
+      <DependentUpon>frmGridAlumnos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGridAsistencia.resx">
+      <DependentUpon>frmGridAsistencia.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGridMaterias.resx">
+      <DependentUpon>frmGridMaterias.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGridProfesores.resx">
+      <DependentUpon>frmGridProfesores.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMantAlumnos.resx">
+      <DependentUpon>frmMantAlumnos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMantAsistencia.resx">
+      <DependentUpon>frmMantAsistencia.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMantMaterias.resx">
+      <DependentUpon>frmMantMaterias.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMantProfesores.resx">
+      <DependentUpon>frmMantProfesores.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="mdiPrincipal.resx">
+      <DependentUpon>mdiPrincipal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\png-clipart-school-information-management-system-education-student-management-text-information-technology-thumbnail.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pngegg.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\graduado.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\salon-de-clases.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\clase.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\profesor.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\puerta-de-salida.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\salida-de-emergencia.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\agregar.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\agregar-usuario.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\editar.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\images.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

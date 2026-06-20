@@ -1,0 +1,41 @@
+C:\Users\UCN\Desktop\PROYECTO FINAL\ProyectoDB\bin\Debug\ProyectoDB.exe.config
+C:\Users\UCN\Desktop\PROYECTO FINAL\ProyectoDB\bin\Debug\ProyectoDB.exe
+C:\Users\UCN\Desktop\PROYECTO FINAL\ProyectoDB\bin\Debug\ProyectoDB.pdb
+C:\Users\UCN\Desktop\PROYECTO FINAL\ProyectoDB\obj\Debug\ProyectoDB.csproj.AssemblyReference.cache
+C:\Users\UCN\Desktop\PROYECTO FINAL\ProyectoDB\obj\Debug\ProyectoDB.Form1.resources
+C:\Users\UCN\Desktop\PROYECTO FINAL\ProyectoDB\obj\Debug\ProyectoDB.mdiPrincipal.resources
+C:\Users\UCN\Desktop\PROYECTO FINAL\ProyectoDB\obj\Debug\ProyectoDB.Properties.Resources.resources
+C:\Users\UCN\Desktop\PROYECTO FINAL\ProyectoDB\obj\Debug\ProyectoDB.csproj.GenerateResource.cache
+C:\Users\UCN\Desktop\PROYECTO FINAL\ProyectoDB\obj\Debug\ProyectoDB.csproj.CoreCompileInputs.cache
+C:\Users\UCN\Desktop\PROYECTO FINAL\ProyectoDB\obj\Debug\ProyectoDB.exe
+C:\Users\UCN\Desktop\PROYECTO FINAL\ProyectoDB\obj\Debug\ProyectoDB.pdb
+C:\Users\UCN\Desktop\ProyectoDB\bin\Debug\ProyectoDB.exe.config
+C:\Users\UCN\Desktop\ProyectoDB\bin\Debug\ProyectoDB.exe
+C:\Users\UCN\Desktop\ProyectoDB\bin\Debug\ProyectoDB.pdb
+C:\Users\UCN\Desktop\ProyectoDB\obj\Debug\ProyectoDB.csproj.AssemblyReference.cache
+C:\Users\UCN\Desktop\ProyectoDB\obj\Debug\ProyectoDB.mdiPrincipal.resources
+C:\Users\UCN\Desktop\ProyectoDB\obj\Debug\ProyectoDB.Properties.Resources.resources
+C:\Users\UCN\Desktop\ProyectoDB\obj\Debug\ProyectoDB.csproj.GenerateResource.cache
+C:\Users\UCN\Desktop\ProyectoDB\obj\Debug\ProyectoDB.csproj.CoreCompileInputs.cache
+C:\Users\UCN\Desktop\ProyectoDB\obj\Debug\ProyectoDB.exe
+C:\Users\UCN\Desktop\ProyectoDB\obj\Debug\ProyectoDB.pdb
+C:\Users\UCN\Desktop\ProyectoDB\obj\Debug\ProyectoDB.frmGridAlumnos.resources
+C:\Users\UCN\Desktop\ProyectoDB\obj\Debug\ProyectoDB.frmMantAlumnos.resources
+C:\Users\User\OneDrive\Desktop\EXAMEN\ProyectoDB\bin\Debug\ProyectoDB.exe.config
+C:\Users\User\OneDrive\Desktop\EXAMEN\ProyectoDB\bin\Debug\ProyectoDB.exe
+C:\Users\User\OneDrive\Desktop\EXAMEN\ProyectoDB\bin\Debug\ProyectoDB.pdb
+C:\Users\User\OneDrive\Desktop\EXAMEN\ProyectoDB\obj\Debug\ProyectoDB.csproj.AssemblyReference.cache
+C:\Users\User\OneDrive\Desktop\EXAMEN\ProyectoDB\obj\Debug\ProyectoDB.frmGridAlumnos.resources
+C:\Users\User\OneDrive\Desktop\EXAMEN\ProyectoDB\obj\Debug\ProyectoDB.frmMantAlumnos.resources
+C:\Users\User\OneDrive\Desktop\EXAMEN\ProyectoDB\obj\Debug\ProyectoDB.mdiPrincipal.resources
+C:\Users\User\OneDrive\Desktop\EXAMEN\ProyectoDB\obj\Debug\ProyectoDB.Properties.Resources.resources
+C:\Users\User\OneDrive\Desktop\EXAMEN\ProyectoDB\obj\Debug\ProyectoDB.csproj.GenerateResource.cache
+C:\Users\User\OneDrive\Desktop\EXAMEN\ProyectoDB\obj\Debug\ProyectoDB.csproj.CoreCompileInputs.cache
+C:\Users\User\OneDrive\Desktop\EXAMEN\ProyectoDB\obj\Debug\ProyectoDB.exe
+C:\Users\User\OneDrive\Desktop\EXAMEN\ProyectoDB\obj\Debug\ProyectoDB.pdb
+C:\Users\User\OneDrive\Desktop\EXAMEN\ProyectoDB\obj\Debug\ProyectoDB.frmGridAsistencia.resources
+C:\Users\User\OneDrive\Desktop\EXAMEN\ProyectoDB\obj\Debug\ProyectoDB.frmMantAsistencia.resources
+C:\Users\User\OneDrive\Desktop\EXAMEN\ProyectoDB\obj\Debug\ProyectoDB.frmGridMaterias.resources
+C:\Users\User\OneDrive\Desktop\EXAMEN\ProyectoDB\obj\Debug\ProyectoDB.frmMantMaterias.resources
+C:\Users\User\OneDrive\Desktop\EXAMEN\ProyectoDB\obj\Debug\ProyectoDB.frmGridProfesores.resources
+C:\Users\User\OneDrive\Desktop\EXAMEN\ProyectoDB\obj\Debug\ProyectoDB.frmMantProfesores.resources
